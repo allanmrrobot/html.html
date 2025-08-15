@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="simple HTML5 webpage for a class assignment ">
+    <title>My Class Assignment</title>
+</head>
+<body>
+    <header>
+        <h1>My Class Assignment</h1>
+        <nav>
+            <ul>
+                <li><a href="html.com" aria-label="About section">About</a></li>
+                <li><a href="html.com" aria-label="Main content section">Content</a></li>
+                <li><a href="html.com" aria-label="Contact section">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <body
+            <h2>About This Page</h2>
+            <p>This is a simple HTML5 web page created for a school assignment. It demonstrates the use of semantic tags, accessibility features, and basic SEO optimization.</p>
+       
+
+        
+            <h2>Main Content</h2>
+            <article>
+                <h3>Why HTML5 is Important</h3>
+                <p>HTML5 provides a structured, accessible, and SEO-friendly foundation for building modern websites.</p>
+            </article>
+        </body>
+        </main>
+
+    <footer id="contact">
+        <h2>Contact</h2>
+        <p>Email: <a href="ndunguallan76@gmail.com">ndunguallan76@gmail.com</a></p>
+        <p>&copy; 2025 My Class Assignment</p>
+    </footer>
+</body>
+</html>
